@@ -1,9 +1,9 @@
 # Customer Churn Prediction and Customer Analytics using Machine Learning
 ## Project Overview
-This project explores the application of machine learning techniques to customer analytics using an e-commerce customer behaviour dataset containing *50,000 records and 25 variables.*
+This project explores the application of machine learning techniques to customer analytics using an e-commerce customer behaviour dataset containing **50,000 records and 25 variables.**
 The primary objective is to identify customers who are likely to leave an e-commerce platform, understand their purchasing behaviour, estimate their Customer Lifetime Value (CLV), and identify meaningful customer segments.
 
-The project follows the CRISP-DM methodology and implements three major machine learning approaches:
+The project follows the **CRISP-DM methodology** and implements three major machine learning approaches:
 
 # 1. Customer Churn Prediction – Classification
 
@@ -22,7 +22,7 @@ Models were evaluated using:
 - ROC-AUC
 - Confusion Matrix
 
-Best-performing model: Tuned Random Forest achieved 91.70% accuracy, 92.25% precision, 77.82% recall, and 84.42% F1-score.
+Best-performing model: Tuned Random Forest achieved **91.70% accuracy, 92.25% precision, 77.82% recall, and 84.42% F1-score.**
 
 # 2. Customer Lifetime Value Prediction – Regression
 
@@ -37,7 +37,7 @@ Algorithms implemented:
 Models were evaluated using 
 - MAE, MSE, RMSE, and R².
 
-Best-performing model: Random Forest Regressor achieved an R² score of 0.9323.
+Best-performing model: Random Forest Regressor achieved an **R² score of 0.9323.**
 
 # 3. Customer Segmentation – Clustering
 
@@ -51,7 +51,7 @@ Algorithms implemented:
 Evaluated clustering performance using 
 - Silhouette Score and Davies-Bouldin Index.
 
-The analysis explored customer segments with different churn behaviours to support more targeted customer retention strategies.
+The analysis explored customer segments with different churn behaviours to support **more targeted customer retention strategies.**
 
 # Technologies and Libraries
 - Python

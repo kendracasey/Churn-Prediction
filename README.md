@@ -1,6 +1,6 @@
 # Customer Churn Prediction and Customer Analytics using Machine Learning
 ## Project Overview
-This project explores the application of machine learning techniques to customer analytics using an e-commerce customer behaviour dataset containing 50,000 records and 25 variables.
+This project explores the application of machine learning techniques to customer analytics using an e-commerce customer behaviour dataset containing *50,000 records and 25 variables.*
 The primary objective is to identify customers who are likely to leave an e-commerce platform, understand their purchasing behaviour, estimate their Customer Lifetime Value (CLV), and identify meaningful customer segments.
 
 The project follows the CRISP-DM methodology and implements three major machine learning approaches:
@@ -75,4 +75,5 @@ The analysis explored customer segments with different churn behaviours to suppo
 # Business Objective
 The overall goal is to demonstrate how machine learning can support e-commerce businesses in improving customer retention, understanding customer value, and developing data-driven marketing strategies.
 
-# Project Type: Academic AI / Machine Learning Project
+## Project Type: Academic AI / Machine Learning Project
+## Author: Kendra Casey
